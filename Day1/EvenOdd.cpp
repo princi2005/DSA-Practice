@@ -13,5 +13,6 @@ int main()
     else {
         cout<<n<<" is a odd no";
     }
+    
     return 0;
 }
