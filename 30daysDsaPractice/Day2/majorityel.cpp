@@ -8,9 +8,8 @@ int moorealogo(int arr[],int n){
         if (freq == 0)
         {
             ans=arr[i];
-            freq=1;
         }
-        else if (ans == arr[i])
+        if (ans == arr[i])
         {
             freq++;
         }
