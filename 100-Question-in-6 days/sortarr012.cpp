@@ -24,7 +24,7 @@ int main()
         {
             mid++;
         }
-        else // arr[mid] == 2
+        else 
         {
             int temp = arr[mid];
             arr[mid] = arr[high];
