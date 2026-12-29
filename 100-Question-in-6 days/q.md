@@ -12,11 +12,11 @@ Q15. Best Time to Buy & Sell Stock
 2. Two Pointers (In-Place / Swap / Read-Write) (5 Sawal)
 Do index (i, j ya low, mid, high) ek hi array pe ghoomte hain — extra array nahi lagta (O(1) space).
 
-Q3. Reverse Array In-Place (i = 0, j = n-1 → swap)
+Q3. Reverse Array In-Place 
 
-Q4. Move All Zeros to End (slow pointer non-zero rakhta hai, fast pointer scan karta hai)
+Q4. Move All Zeros to End 
 
-Q7. Remove Duplicates from Sorted Array (slow pointer unique likhta hai, fast aage badhta hai)
+Q7. Remove Duplicates from Sorted Array 
 
 Q11. Rotate Array Right by K (3-step Reverse trick = Q3 ko 3 baar lagao!)
 
