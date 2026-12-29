@@ -7,8 +7,7 @@ Q2. Second Largest Element (max1, max2 track karo)
 
 Q5. Check if Sorted (bas har step pe arr[i] >= arr[i-1] check karo)
 
-Q15. Best Time to Buy & Sell Stock (minPrice track karo, price - minPrice se profit nikalo)
-
+Q15. Best Time to Buy & Sell Stock
 
 2. Two Pointers (In-Place / Swap / Read-Write) (5 Sawal)
 Do index (i, j ya low, mid, high) ek hi array pe ghoomte hain — extra array nahi lagta (O(1) space).
