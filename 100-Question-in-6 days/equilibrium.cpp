@@ -10,20 +10,20 @@ int main() {
         totalSum += arr[i];
     }
 
-    int leftSum = 0;
+    int suffix = 0;
     int ans = -1;
 
     for (int i = 0; i < n; i++) {
-        int rightSum = totalSum - leftSum - arr[i];
+        int prefix = totalSum - suffix - arr[i];
 
-        if (leftSum == rightSum) {
+        if (suffix == prefix) {
             ans = i;
             break;
         }
 
-        leftSum += arr[i];
+        suffix += arr[i];
     }
 
-    cout << ans; // Output: 2
+    cout << ans; 
     return 0;
 }
