@@ -6,16 +6,16 @@ int main() {
     string s;
     cin >> s;
 
+    int freq[256] = {0};
+
     for (int i = 0; i < (int)s.length(); i++) {
-        int count = 0;
+        unsigned char ch = s[i];
+        freq[ch]++;
+    }
 
-        for (int j = 0; j < (int)s.length(); j++) {
-            if (s[i] == s[j]) {
-                count++;
-            }
-        }
-
-        if (count == 1) {
+    for (int i = 0; i < (int)s.length(); i++) {
+        unsigned char ch = s[i];
+        if (freq[ch] == 1) {
             cout << s[i];
             return 0;
         }
