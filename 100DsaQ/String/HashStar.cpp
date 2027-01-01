@@ -2,26 +2,35 @@
 #include <string>
 using namespace std;
 
-int main() {
+int main()
+{
     string s;
     cin >> s;
 
     int star = 0, hash = 0;
-    for (char c : s) {
-        if (c == '*') {
+    for (char c : s)
+    {
+        if (c == '*')
+        {
             star++;
-        } else if (c == '#') {
+        }
+        else if (c == '#')
+        {
             hash++;
         }
     }
 
     int count = star - hash;
-
-    if (count > 0) {
+    if (count > 0)
+    {
         cout << count << " (Positive)";
-    } else if (count < 0) {
+    }
+    else if (count < 0)
+    {
         cout << count << " (Negative)";
-    } else {
+    }
+    else
+    {
         cout << count << " (Balanced)";
     }
 
