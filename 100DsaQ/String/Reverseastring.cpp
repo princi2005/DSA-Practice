@@ -24,6 +24,7 @@ int main()
         {
            int l = start;
            int r = i-1;
+           
            while (l < r)
            {
               char temp = s[l];
