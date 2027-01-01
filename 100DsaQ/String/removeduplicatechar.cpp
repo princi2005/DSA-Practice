@@ -1,23 +1,24 @@
 #include <iostream>
-#include<string>
+#include <string>
 using namespace std;
 
 int main()
 {
     string s;
-    cin>>s;
-    bool isseen[256]={false};
-    string ans="";
+    cin >> s;
+
+    bool isseen[256] = {false};
+    string ans = "";
     for (int i = 0; i < (int)s.length(); i++)
     {
-        unsigned char ch=s[i];
+        unsigned char ch = s[i];
         if (isseen[ch])
         {
-           continue;
+            continue;
         }
         isseen[ch] = true;
-        ans+=ch;
+        ans += ch;
     }
-    cout<<ans;
+    cout << ans;
     return 0;
 }
